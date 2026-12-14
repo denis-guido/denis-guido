@@ -17,33 +17,33 @@ I build backend services for mission-critical, always-on payment platforms in th
 
 ## Currently
 
-- Practicing data structures and algorithms in Java → [java-algorithms-lab](https://github.com/DenisCodeLabs/java-algorithms-lab)
+- Practicing data structures and algorithms in Java → [java-algorithms-lab](https://github.com/denis-guido/java-algorithms-lab)
 - Writing about the math behind software systems → [Software architecture based on linear algebra](https://denisguido.substack.com/p/arquitectura-de-software-basada-en) (Spanish)
 
 ## Projects
 
-### Car Rental Web App — [PlatinoWeb](https://github.com/DenisCodeLabs/PlatinoWeb)
+### Car Rental Web App — [PlatinoWeb](https://github.com/denis-guido/PlatinoWeb)
 Car rental web app designed to make booking fast and simple. [Live demo](https://alexguido.github.io/PlatinoWeb/)
 
 *Tech: JavaScript, React, HTML, CSS, Java, PHP*
 
 [![Car rental web app](https://i.postimg.cc/c4NzJ2bq/comercial.png)](https://alexguido.github.io/PlatinoWeb/)
 
-### Customer Management — [ControlDeClientes](https://github.com/DenisCodeLabs/ControlDeClientes)
+### Customer Management — [ControlDeClientes](https://github.com/denis-guido/ControlDeClientes)
 Full-stack CRUD app that lists customers from a MySQL database and shows totals such as overall balance and number of customers.
 
 *Tech: Java 17, Maven, GlassFish, MySQL, Bootstrap 5*
 
-### REST API in Java — [Api_Rest](https://github.com/DenisCodeLabs/Api_Rest)
+### REST API in Java — [Api_Rest](https://github.com/denis-guido/Api_Rest)
 REST API that performs CRUD operations on a database using JDBC and JPA.
 
 *Tech: Java, Spring, Hibernate*
 
-### Applied Python — [python-math-eng-finance](https://github.com/DenisCodeLabs/python-math-eng-finance)
+### Applied Python — [python-math-eng-finance](https://github.com/denis-guido/python-math-eng-finance)
 Examples and exercises in Python applied to mathematics, engineering and finance.
 
 ## Algorithms
 
-- [java-algorithms-lab](https://github.com/DenisCodeLabs/java-algorithms-lab): data structures, algorithms and interview problems in Java
-- [DataStructures](https://github.com/DenisCodeLabs/DataStructures): data structures implemented in Java
+- [java-algorithms-lab](https://github.com/denis-guido/java-algorithms-lab): data structures, algorithms and interview problems in Java
+- [DataStructures](https://github.com/denis-guido/DataStructures): data structures implemented in Java
 - Solutions to problems from Cormen's *Introduction to Algorithms* and [HackerRank](https://www.hackerrank.com/profile/alexanderguido) challenges
